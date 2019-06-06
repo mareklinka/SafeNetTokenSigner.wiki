@@ -1,4 +1,3 @@
-# History of the project and implementation details
 Okay, so the story goes like this:
 
 You are creating an awesome application for a client, with a mobile frontend. Development is slowly nearing completion so it's time to start thinking about the realities of product deployment to the end-users. Of course, mobile clients being mobile clients, you need to sign your frontend with a code signing certificate.
